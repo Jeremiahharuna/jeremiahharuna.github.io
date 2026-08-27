@@ -1,33 +1,273 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Jeremiah Haruna Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeremiah Haruna | Portfolio</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:#f5f7fa;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#0078D4,#00B4D8);
+color:white;
+padding:80px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+header p{
+font-size:1.2rem;
+max-width:700px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:white;
+color:#0078D4;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+}
+
+section{
+padding:60px 10%;
+}
+
+.section-title{
+font-size:2rem;
+margin-bottom:30px;
+text-align:center;
+color:#0078D4;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.skill-card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+transition:.3s;
+}
+
+.project-card:hover{
+transform:translateY(-5px);
+}
+
+.project-card h3{
+color:#0078D4;
+}
+
+footer{
+background:#1e293b;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+.contact a{
+color:#0078D4;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
 </head>
+
 <body>
+
+<header>
 
 <h1>Jeremiah Haruna</h1>
 
-<p>
-IT Assistant | Power Platform Developer | Automation Specialist
-</p>
-
-<h2>About Me</h2>
+<h2>IT Assistant | Power Platform Developer</h2>
 
 <p>
-I build business solutions using Microsoft Power Apps,
-Power Automate, SharePoint, and Microsoft 365.
+Building business solutions that automate processes,
+improve efficiency, and drive digital transformation
+using Microsoft technologies.
 </p>
 
-<h2>Projects</h2>
+<a href="#projects" class="btn">View My>
 
-<ul>
-<li>Salary Advance System</li>
-<li>Transport Request App</li>
-<li>Stock Management App</li>
-<li>Budget Approval Workflow</li>
-<li>Recruitment Planner</li>
-<li>Business development hub</li>
-</ul>
+<section>
+
+<h2 class="section-title">About Me</h2>
+
+<p style="text-align:center;max-width:900px;margin:auto;">
+I specialize in business process automation using Microsoft Power Platform,
+SharePoint Online, and Microsoft 365. My focus is helping organizations
+eliminate manual processes, improve approval workflows,
+and create scalable digital solutions.
+</p>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill-card">
+<h3>Power Apps</h3>
+<p>Custom Business Applications</p>
+</div>
+
+<div class="skill-card">
+<h3>Power Automate</h3>
+<p>Workflow Automation</p>
+</div>
+
+<div class="skill-card">
+<h3>SharePoint</h3>
+<p>Data Management</p>
+</div>
+
+<div class="skill-card">
+<h3>Power BI</h3>
+<p>Reporting & Analytics</p>
+</div>
+
+<div class="skill-card">
+<h3>Microsoft 365</h3>
+<p>Productivity Solutions</p>
+</div>
+
+<div class="skill-card">
+<h3>Data Protection</h3>
+<p>Compliance & Governance</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Featured Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+
+<h3>Salary Advance System</h3>
+
+<p>
+Automated salary advance requests and approval workflows
+using Power Apps, SharePoint, and Power Automate.
+</p>
+
+</div>
+
+<div class="project-card">
+
+<h3>Transport Request Application</h3>
+
+<p>
+Digitized transportation and travel request management
+with approval tracking and notifications.
+</p>
+
+</div>
+
+<div class="project-card">
+
+<h3>Inventory Management App</h3>
+
+<p>
+Stock request and inventory control platform for managing
+consumables, non-consumables, and toners.
+</p>
+
+</div>
+
+<div class="project-card">
+
+<h3>Budget Approval Workflow</h3>
+
+<p>
+Automated budget approval process using SharePoint
+relationships and dynamic email generation.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Certifications</h2>
+
+<p style="text-align:center;">
+🏆 Data Protection and Compliance Audit (DPCA)<br>
+National Data Protection Commission (NDPC)
+</p>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Contact</h2>
+
+<div class="contact" style="text-align:center;">
+
+<p>
+LinkedIn:
+<a href="https://www.linkedin.comiah-haruna
+Jeremiah Haruna
+</a>
+</p>
+
+<p>
+Email: your-email@example.com
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Jeremiah Haruna | Power Platform Developer Portfolio
+</p>
+
+</footer>
 
 </body>
 </html>
